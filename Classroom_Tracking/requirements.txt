@@ -1,0 +1,6 @@
+# Classroom People Tracker — Dependencies
+# Install with:  pip install -r requirements.txt
+
+ultralytics>=8.0.0       # YOLOv8 (detection + built-in tracking)
+opencv-python>=4.8.0     # Video I/O and drawing
+numpy>=1.24.0            # Array operations (installed with ultralytics)
