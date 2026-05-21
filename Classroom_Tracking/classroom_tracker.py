@@ -1,14 +1,3 @@
-"""
-Classroom People Tracker — YOLOv8 + OpenCV
-
-Detects people in a classroom video, tracks them with unique IDs,
-figures out who the teacher is vs students, and overlays a head count.
-
-Usage:
-    python classroom_tracker.py --source classroom.mp4
-    python classroom_tracker.py --source classroom.mp4 --show
-"""
-
 import argparse
 import sys
 import os
@@ -234,8 +223,6 @@ def process_video(source, output="output.mp4", confidence=0.35, show=False):
     print(f"  Total unique people tracked: {len(labels)}")
     print(f"{'='*50}\n")
 
-
-# --------------- Entry Point ---------------
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
